@@ -1,4 +1,4 @@
-<img src="assets/banner.jpg" alt="banner" width="100%">
+<img src="assets/banner.gif" alt="banner" width="100%">
 
 <img src="assets/divider.svg" alt="" width="100%">
 
